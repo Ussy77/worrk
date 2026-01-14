@@ -1,0 +1,26 @@
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(22, 55, 32);
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.player {
+    text-align: center;
+    background: #111111;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+button {
+    font-size: 18px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #1db954;
+    cursor: pointer;
+}
